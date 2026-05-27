@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estudio Jurídico Valles | Córdoba</title>
+<meta name="description" content="Estudio Jurídico Valles. Derecho de Familia, Sucesiones, Derecho Laboral y Jubilaciones. Arturo M. Bas 373, Córdoba. M.P. N°1-42185 · M° Fed. T°510 F°498.">
+<link rel="icon" href="./favicon.png" type="image/png">
+<meta property="og:title" content="Estudio Jurídico Valles">
+<meta property="og:description" content="Asesoramiento legal en Derecho de Familia, Sucesiones, Laboral y Jubilaciones. Córdoba.">
+<meta property="og:image" content="./abogada.png">
+<meta name="theme-color" content="#0e0b08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&family=Tenor+Sans&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{
+  --black:#0e0b08;
+  --black-mid:#161109;
+  --black-lt:#1f1710;
+  --card-bg:#1a130b;
+  --gold:#c8a96e;
+  --gold-lt:#dfc08a;
+  --gold-dk:#a07e45;
+  --gold-pale:rgba(200,169,110,.12);
+  --cream:#f5ede0;
+  --cream-dk:#e8d9c4;
+  --white:#fff;
+  --off-white:#faf6f0;
+  --text:#2a1f12;
+  --muted:#8a7660;
+  --border:rgba(200,169,110,.2);
+  --border-lt:rgba(200,169,110,.1);
+  --grad-gold:linear-gradient(135deg,#a07e45 0%,#c8a96e 55%,#dfc08a 100%);
+  --grad-dark:linear-gradient(135deg,#0e0b08 0%,#1f1710 100%);
+  color-scheme:dark;
+  forced-color-adjust:none;
+  color-adjust:exact;
+  -webkit-print-color-adjust:exact;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;color:var(--cream);background:var(--black);overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+img{display:block;max-width:100%;image-rendering:-webkit-optimize-contrast;}
+
+/* REVEAL con delays para ritmo */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.reveal-left{opacity:0;transform:translateX(-24px);transition:opacity .75s ease,transform .75s ease;}
+.reveal-left.visible{opacity:1;transform:none;}
+.reveal-right{opacity:0;transform:translateX(24px);transition:opacity .75s ease,transform .75s ease;}
+.reveal-right.visible{opacity:1;transform:none;}
+.reveal:nth-child(2){transition-delay:.1s;}
+.reveal:nth-child(3){transition-delay:.2s;}
+.reveal:nth-child(4){transition-delay:.3s;}
+.reveal:nth-child(5){transition-delay:.4s;}
+
+/* UTILS */
+.sec-tag{font-size:.65rem;font-weight:600;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.8vw,3rem);font-weight:500;line-height:1.18;}
+.sec-title em{font-style:italic;color:var(--gold);}
+
+/* ═══ HEADER ═══ */
+#header{
+  position:fixed;top:0;left:0;right:0;z-index:900;
+  padding:0 3%;height:90px;
+  display:flex;align-items:center;justify-content:space-between;
+  transition:background .4s,box-shadow .4s;
+}
+#header.scrolled{background:rgba(14,11,8,.96);backdrop-filter:blur(12px);box-shadow:0 1px 24px rgba(0,0,0,.5);border-bottom:1px solid var(--border-lt);}
+.h-logo{display:flex;flex-direction:column;gap:.25rem;}
+.h-logo-name{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:400;color:var(--cream);letter-spacing:.04em;line-height:1;text-align:center;font-style:italic;}
+.h-logo-sub{font-size:.58rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:rgba(200,169,110,.55);text-align:center;}
+.h-nav{display:flex;align-items:center;gap:1.8rem;}
+.h-nav a{font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(245,237,224,.6);transition:color .3s;}
+.h-nav a:hover{color:var(--cream);}
+.h-cta-btn{
+  display:flex;align-items:center;gap:.5rem;
+  padding:.55rem 1.2rem;
+  border:1px solid var(--border);
+  color:var(--gold-lt);font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  transition:background .3s,color .3s,border-color .3s;
+}
+.h-cta-btn:hover{background:var(--gold-pale);border-color:var(--gold);color:var(--cream);}
+.h-gold-top{position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad-gold);}
+
+/* HAMBURGER */
+#menu-toggle{display:none;background:none;border:none;cursor:pointer;width:40px;flex-direction:column;justify-content:center;align-items:center;gap:5px;position:fixed;top:0;right:4%;z-index:10001;height:100px;}
+#menu-toggle span{display:block;width:22px;height:1.5px;background:var(--cream);transition:transform .35s,opacity .35s;transform-origin:center;}
+#menu-toggle.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+#menu-toggle.open span:nth-child(2){opacity:0;}
+#menu-toggle.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+#mobile-nav{position:fixed;top:0;left:0;right:0;background:var(--black-mid);border-bottom:2px solid var(--gold);padding:90px 7% 2rem;display:flex;flex-direction:column;align-items:center;z-index:10000;transform:translateY(-110%);transition:transform .38s cubic-bezier(.4,0,.2,1);}
+#mobile-nav.open{transform:translateY(0);}
+#mobile-nav .mn-logo{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--cream);text-align:center;padding-bottom:1.4rem;border-bottom:1px solid var(--border-lt);margin-bottom:.5rem;width:100%;}
+#mobile-nav .mn-logo span{display:block;font-size:.6rem;font-weight:500;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-top:.3rem;}
+#mobile-nav a{font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(245,237,224,.7);padding:.9rem 0;width:100%;text-align:center;border-bottom:1px solid rgba(200,169,110,.08);transition:color .3s;}
+#mobile-nav a:hover{color:var(--gold);}
+#mobile-nav .mn-cta{margin-top:1.2rem;border:1px solid var(--border);color:var(--gold);text-align:center;padding:.88rem;width:100%;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;}
+#overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9999;}
+#overlay.open{display:block;}
+
+/* ═══ HERO ═══ */
+#hero{
+  min-height:100vh;background:var(--black);
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;
+}
+.hero-gold-top{position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad-gold);z-index:3;}
+/* Foto legal de fondo total */
+.hero-photo{
+  position:absolute;inset:0;
+  background-image:url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1800&q=80');
+  background-size:cover;background-position:center center;
+  filter:brightness(.35) saturate(.4);
+  mix-blend-mode:normal;
+}
+/* Overlay con color del fondo + gradiente dorado sutil */
+.hero-fade{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 80% 70% at 30% 50%, rgba(200,169,110,.08) 0%, transparent 60%),
+    linear-gradient(135deg,rgba(14,11,8,.88) 0%,rgba(14,11,8,.72) 50%,rgba(14,11,8,.85) 100%);
+  mix-blend-mode:multiply;
+}
+.hero-fade-bottom{position:absolute;bottom:0;left:0;right:0;height:150px;background:linear-gradient(to top,var(--black) 0%,transparent 100%);z-index:1;}
+/* Textura de grilla sobre todo */
+.hero-texture{
+  position:absolute;inset:0;z-index:1;
+  background-image:
+    linear-gradient(rgba(200,169,110,.04) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(200,169,110,.04) 1px,transparent 1px);
+  background-size:52px 52px;
+}
+.hero-content{
+  position:relative;z-index:2;
+  padding:130px 5% 90px;
+  width:100%;max-width:1300px;margin:0 auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:4rem;
+  align-items:center;
+}
+.hero-left{display:flex;flex-direction:column;gap:1.8rem;}
+/* Panel derecho con stats y credenciales */
+.hero-right{
+  display:flex;flex-direction:column;gap:1.2rem;
+  padding-left:2rem;
+  border-left:1px solid rgba(200,169,110,.15);
+}
+.hero-stat{
+  display:flex;flex-direction:column;gap:.3rem;
+  padding:1.4rem 1.6rem;
+  background:rgba(200,169,110,.05);
+  border:1px solid rgba(200,169,110,.1);
+  border-left:2px solid var(--gold);
+}
+.hero-stat-num{
+  font-family:'DM Sans',sans-serif;
+  font-size:3.2rem;font-weight:800;line-height:1;
+  color:var(--gold);letter-spacing:-.03em;
+}
+.hero-stat-label{font-size:.76rem;color:rgba(245,237,224,.5);letter-spacing:.06em;}
+.hero-areas-vert{display:flex;flex-direction:column;gap:.5rem;margin-top:.5rem;}
+.hero-area-row{
+  display:flex;align-items:center;gap:.75rem;
+  font-size:.85rem;color:rgba(245,237,224,.6);
+  padding:.6rem 0;
+  border-bottom:1px solid rgba(200,169,110,.07);
+}
+.hero-area-row:last-child{border-bottom:none;}
+.hero-area-row i{color:var(--gold-dk);font-size:.7rem;flex-shrink:0;}
+.hero-eyebrow{
+  font-size:.62rem;font-weight:500;letter-spacing:.3em;text-transform:uppercase;
+  color:rgba(200,169,110,.6);
+  display:flex;align-items:center;gap:.7rem;
+}
+.hero-eyebrow::before{content:'';display:block;width:22px;height:1px;background:rgba(200,169,110,.5);}
+.hero-h1{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2.8rem,5.5vw,4.6rem);
+  font-weight:500;line-height:1.05;color:var(--cream);
+  letter-spacing:-.01em;
+}
+.hero-h1 em{font-style:italic;display:block;color:var(--gold);font-size:clamp(2.8rem,5.5vw,4.6rem);font-weight:400;margin-top:.6rem;}
+.hero-divider{width:40px;height:1px;background:var(--gold);opacity:.5;}
+.hero-sub{font-size:.97rem;line-height:1.78;color:rgba(245,237,224,.55);max-width:440px;}
+/* Áreas rápidas */
+.hero-areas{display:flex;flex-wrap:wrap;gap:.5rem;}
+.hero-area-pill{
+  font-size:.7rem;font-weight:500;letter-spacing:.08em;
+  padding:.35rem .85rem;
+  border:1px solid rgba(200,169,110,.25);
+  color:rgba(245,237,224,.55);
+}
+.hero-btns{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn-gold{
+  display:inline-flex;align-items:center;gap:.55rem;
+  padding:.95rem 2rem;
+  background:var(--grad-gold);
+  color:var(--black);font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  transition:opacity .3s,transform .3s;
+}
+.btn-gold:hover{opacity:.88;transform:translateY(-2px);}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:.55rem;
+  padding:.95rem 1.8rem;
+  border:1px solid rgba(245,237,224,.2);
+  color:rgba(245,237,224,.7);font-size:.8rem;font-weight:500;
+  transition:border-color .3s,color .3s;
+}
+.btn-outline:hover{border-color:var(--cream);color:var(--cream);}
+.hero-conf{display:flex;align-items:center;gap:.4rem;font-size:.72rem;color:rgba(245,237,224,.28);padding-top:.3rem;}
+.hero-conf i{color:var(--gold-dk);font-size:.75rem;}
+/* Card matrícula */
+.hero-mp{
+  display:inline-flex;align-items:center;gap:.7rem;
+  font-size:.72rem;color:rgba(245,237,224,.38);
+  padding:.6rem 1rem;border:1px solid rgba(200,169,110,.15);
+  width:fit-content;
+}
+.hero-mp i{color:var(--gold-dk);}
+
+/* ═══ TRUST BAR ═══ */
+#trustbar{
+  background:var(--black-mid);
+  border-top:1px solid var(--border-lt);
+  border-bottom:1px solid var(--border-lt);
+  padding:22px 4%;
+}
+.tb-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(200,169,110,.1);}
+.tb-item{display:flex;align-items:center;gap:.7rem;padding:1.4rem 1.6rem;background:var(--black-mid);}
+.tb-item:last-child{border-right:none;}
+.tb-icon{width:38px;height:38px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(200,169,110,.25);color:var(--gold);font-size:.85rem;flex-shrink:0;}
+.tb-item h5{font-size:.82rem;font-weight:600;color:var(--cream);margin-bottom:.15rem;}
+.tb-item p{font-size:.72rem;color:var(--muted);line-height:1.3;}
+
+/* ═══ ÁREAS ═══ */
+#areas{background:var(--off-white);padding:100px 4%;color:var(--text);}
+.areas-inner{max-width:1200px;margin:0 auto;}
+.areas-head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1rem;margin-bottom:4rem;}
+.areas-head .sec-tag{color:var(--gold-dk);}
+.areas-head .sec-title{color:var(--text);}
+.areas-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(160,126,69,.15);}
+.area-card{
+  background:var(--off-white);
+  padding:2.4rem 1.8rem;
+  display:flex;flex-direction:column;gap:1.1rem;
+  position:relative;overflow:hidden;
+  transition:background .3s;
+}
+.area-card:hover{background:#f0e8d8;}
+.area-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--grad-gold);transform:scaleX(0);transform-origin:left;transition:transform .4s;}
+.area-card:hover::after{transform:scaleX(1);}
+.area-icon{
+  width:52px;height:52px;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--black);color:var(--gold);font-size:1.1rem;
+}
+.area-card h3{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;color:var(--text);line-height:1.2;}
+.area-card p{font-size:.86rem;color:#6b5a42;line-height:1.68;}
+.area-num{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:rgba(160,126,69,.2);line-height:1;margin-bottom:-.3rem;}
+
+/* ═══ SOBRE MÍ ═══ */
+#sobre{background:var(--black);padding:100px 4%;position:relative;overflow:hidden;}
+.sobre-pat{position:absolute;inset:0;background-image:linear-gradient(rgba(200,169,110,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(200,169,110,.03) 1px,transparent 1px);background-size:50px 50px;}
+.sobre-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:.85fr 1fr;gap:5rem;align-items:center;position:relative;z-index:1;}
+.sobre-photo{position:relative;}
+.sobre-photo-img{
+  width:100%;aspect-ratio:3/4;object-fit:cover;
+  object-position:center top;
+  filter:brightness(.9) saturate(.88);
+}
+.sobre-photo::before{
+  content:'';position:absolute;
+  top:1.8rem;left:1.8rem;right:-1.8rem;bottom:-1.8rem;
+  border:1px solid var(--border);z-index:-1;
+}
+.sobre-photo-badge{
+  position:absolute;bottom:-1px;right:-1px;
+  background:var(--black-lt);border:1px solid var(--border);
+  padding:1rem 1.4rem;
+  display:flex;flex-direction:column;gap:.15rem;
+}
+.badge-num{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;color:var(--cream);}
+.badge-label{font-size:.6rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-dk);}
+.sobre-right{display:flex;flex-direction:column;gap:1.8rem;}
+.sobre-right .sec-title{color:var(--cream);}
+.sobre-body{font-size:.96rem;color:rgba(245,237,224,.55);line-height:1.85;}
+.sobre-quote{padding:1.4rem 1.6rem;border-left:2px solid var(--gold);background:rgba(200,169,110,.06);}
+.sobre-quote p{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-style:italic;color:rgba(245,237,224,.75);line-height:1.65;}
+.sobre-feats{display:flex;flex-direction:column;gap:.75rem;}
+.sobre-feat{display:flex;align-items:flex-start;gap:.65rem;font-size:.88rem;color:rgba(245,237,224,.65);}
+.sobre-feat i{color:var(--gold);font-size:.75rem;margin-top:.2rem;flex-shrink:0;}
+.sobre-feat strong{color:var(--cream);}
+.mp-badge{
+  display:inline-flex;align-items:center;gap:.7rem;
+  padding:.8rem 1.2rem;
+  background:rgba(200,169,110,.08);
+  border:1px solid var(--border);
+  font-size:.78rem;color:rgba(245,237,224,.55);
+  width:fit-content;
+}
+.mp-badge i{color:var(--gold);}
+
+/* ═══ REELS ═══ */
+#reels{background:var(--black-mid);padding:100px 4%;position:relative;overflow:hidden;}
+.reels-pat{position:absolute;inset:0;background-image:radial-gradient(rgba(200,169,110,.05) 1px,transparent 1px);background-size:28px 28px;}
+.reels-inner{max-width:1200px;margin:0 auto;position:relative;z-index:1;}
+.reels-head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1rem;margin-bottom:3.5rem;}
+.reels-head .sec-title{color:var(--cream);}
+.reels-head p{font-size:.9rem;color:var(--muted);max-width:500px;text-align:center;}
+.reels-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;align-items:start;}
+.reel-wrap{display:flex;flex-direction:column;gap:0;overflow:hidden;border:1px solid var(--border-lt);}
+.reels-cta{display:flex;justify-content:center;margin-top:2.5rem;}
+.reels-ig-link{
+  display:inline-flex;align-items:center;gap:.6rem;
+  font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--gold);border-bottom:1px solid rgba(200,169,110,.3);padding-bottom:2px;
+  transition:color .3s;
+}
+.reels-ig-link:hover{color:var(--gold-lt);}
+
+/* ═══ EQUIPO ═══ */
+#equipo{
+  padding:100px 4%;position:relative;overflow:hidden;
+  background:
+    linear-gradient(135deg,rgba(14,11,8,.88) 0%,rgba(14,11,8,.75) 50%,rgba(14,11,8,.88) 100%),
+    url('https://images.unsplash.com/photo-1521791055366-0d553872952f?w=1800&q=80') center/cover no-repeat;
+}
+#equipo::before{display:none;}
+#equipo::after{display:none;}
+.equipo-pat{position:absolute;inset:0;background-image:radial-gradient(rgba(200,169,110,.04) 1px,transparent 1px);background-size:32px 32px;}
+.equipo-inner{max-width:1200px;margin:0 auto;position:relative;z-index:2;}
+.equipo-head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1rem;margin-bottom:3.5rem;}
+.equipo-head .sec-title{color:var(--cream);}
+.equipo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.miembro{
+  background:rgba(200,169,110,.05);
+  border:1px solid var(--border-lt);
+  padding:2rem 1.6rem;
+  display:flex;flex-direction:column;align-items:center;gap:1rem;
+  text-align:center;
+  transition:border-color .3s,background .3s;
+  position:relative;overflow:hidden;
+}
+.miembro::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad-gold);transform:scaleX(0);transform-origin:left;transition:transform .4s;}
+.miembro:hover::before{transform:scaleX(1);}
+.miembro:hover{border-color:var(--border);background:rgba(200,169,110,.09);}
+.miembro-avatar{
+  width:88px;height:88px;border-radius:50%;overflow:hidden;
+  border:2px solid var(--border);flex-shrink:0;
+}
+.miembro-avatar img{width:100%;height:100%;object-fit:cover;object-position:center top;}
+.miembro-avatar.generic{
+  background:var(--black-mid);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--gold-dk);font-size:2rem;
+}
+.miembro h4{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;color:var(--cream);}
+.miembro-role{font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);}
+.miembro-wa{
+  display:inline-flex;align-items:center;gap:.4rem;
+  font-size:.8rem;color:rgba(245,237,224,.45);
+  margin-top:.3rem;transition:color .3s;
+}
+.miembro-wa:hover{color:#25D366;}
+.miembro-wa i{color:#25D366;font-size:.85rem;}
+
+/* ═══ FAQ ═══ */
+#faq{background:var(--off-white);padding:100px 4%;color:var(--text);}
+.faq-inner{max-width:780px;margin:0 auto;}
+.faq-head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1rem;margin-bottom:3.5rem;}
+.faq-head .sec-tag{color:var(--gold-dk);}
+.faq-head .sec-title{color:var(--text);}
+.faq-item{border-bottom:1px solid rgba(160,126,69,.18);}
+.faq-q{
+  width:100%;background:none;border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  padding:1.4rem 2rem;
+  font-family:'DM Sans',sans-serif;font-size:.95rem;font-weight:600;color:var(--text);
+  text-align:center;position:relative;gap:1rem;
+}
+.faq-icon{
+  width:28px;height:28px;flex-shrink:0;
+  border:1px solid rgba(160,126,69,.4);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--gold-dk);font-size:.8rem;
+  transition:transform .35s;
+  position:absolute;right:0;
+}
+.faq-item.open .faq-icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;}
+.faq-item.open .faq-a{max-height:200px;}
+.faq-a p{font-size:.9rem;color:#6b5a42;line-height:1.72;padding:0 2rem 1.4rem;text-align:center;}
+
+/* ═══ CONTACTO ═══ */
+#contacto{background:var(--black);padding:100px 4%;position:relative;overflow:hidden;}
+.contacto-pat{position:absolute;inset:0;background-image:linear-gradient(rgba(200,169,110,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(200,169,110,.04) 1px,transparent 1px);background-size:50px 50px;}
+.contacto-vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 30%,var(--black) 78%);}
+.contacto-inner{max-width:1200px;margin:0 auto;position:relative;z-index:1;display:grid;grid-template-columns:1fr 1.1fr;gap:5rem;align-items:start;}
+.c-left{display:flex;flex-direction:column;gap:1.8rem;}
+.c-left .sec-title{color:var(--cream);}
+.c-desc{font-size:.96rem;color:rgba(245,237,224,.52);line-height:1.82;}
+.c-cards{display:flex;flex-direction:column;gap:.8rem;}
+.c-card{
+  display:flex;align-items:center;gap:1.1rem;
+  padding:1.1rem 1.3rem;
+  background:rgba(200,169,110,.05);border:1px solid var(--border-lt);
+  transition:border-color .3s,background .3s;
+}
+.c-card:hover{border-color:var(--border);background:rgba(200,169,110,.09);}
+.c-card-icon{width:40px;height:40px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:var(--black-lt);color:var(--gold);font-size:.9rem;border:1px solid var(--border-lt);}
+.c-card h5{font-size:.62rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dk);margin-bottom:.2rem;}
+.c-card p{font-size:.9rem;font-weight:500;color:var(--cream);}
+.c-card a{color:var(--cream);transition:color .3s;}
+.c-card a:hover{color:var(--gold-lt);}
+
+/* Formulario */
+.c-form-wrap{display:flex;flex-direction:column;margin-top:3.5rem;}
+.c-form-head{background:var(--black-lt);border:1px solid var(--border-lt);border-bottom:none;border-top:2px solid var(--gold);padding:1.8rem 2rem 1.4rem;}
+.c-form-head h3{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--cream);margin-bottom:.25rem;}
+.c-form-head p{font-size:.8rem;color:var(--muted);}
+.c-form-body{padding:1.6rem 2rem 2rem;background:var(--black-mid);border:1px solid var(--border-lt);border-top:none;}
+.c-form{display:flex;flex-direction:column;gap:1rem;}
+.c-form input,.c-form textarea{
+  width:100%;padding:.85rem 1rem;
+  background:rgba(245,237,224,.04);
+  border:1px solid rgba(200,169,110,.15);
+  color:var(--cream);font-family:'DM Sans',sans-serif;font-size:.9rem;
+  outline:none;transition:border-color .3s;
+}
+.c-form input::placeholder,.c-form textarea::placeholder{color:rgba(245,237,224,.28);}
+.c-form input:focus,.c-form textarea:focus{border-color:var(--gold-dk);}
+.c-form textarea{resize:vertical;min-height:110px;}
+.c-sel-wrap{position:relative;}
+.c-sel-wrap select{
+  appearance:none;width:100%;padding:.85rem 2.8rem .85rem 1rem;
+  background:rgba(245,237,224,.04);
+  border:1px solid rgba(200,169,110,.15);
+  color:var(--cream);font-family:'DM Sans',sans-serif;font-size:.9rem;
+  outline:none;cursor:pointer;transition:border-color .3s;
+}
+.c-sel-wrap select:focus{border-color:var(--gold-dk);}
+.c-sel-arr{position:absolute;right:1rem;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--gold-dk);}
+.c-sel-wrap select option{background:var(--black-lt);color:var(--cream);}
+.c-submit{
+  width:100%;padding:.95rem;
+  background:var(--grad-gold);color:var(--black);
+  border:none;cursor:pointer;
+  font-family:'DM Sans',sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  display:flex;align-items:center;justify-content:center;gap:.5rem;
+  transition:opacity .3s,transform .3s;
+}
+.c-submit:hover{opacity:.88;transform:translateY(-1px);}
+.c-priv{font-size:.72rem;color:rgba(245,237,224,.28);display:flex;align-items:center;justify-content:center;gap:.4rem;}
+.c-priv i{color:var(--gold-dk);}
+
+/* ═══ FOOTER ═══ */
+#footer{background:#090705;padding:2.5rem 4%;border-top:1px solid var(--border-lt);}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr auto;gap:2rem;align-items:center;}
+.footer-brand .fb-name{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:600;color:var(--cream);margin-bottom:.2rem;}
+.footer-brand .fb-mp{font-size:.7rem;color:var(--muted);}
+.footer-info{display:flex;flex-direction:column;gap:.3rem;}
+.footer-info p{font-size:.76rem;color:rgba(245,237,224,.3);line-height:1.6;}
+.footer-info a{color:rgba(245,237,224,.3);transition:color .3s;}
+.footer-info a:hover{color:var(--gold);}
+.footer-social{display:flex;flex-direction:column;align-items:flex-end;gap:.6rem;}
+.footer-social-links{display:flex;gap:.6rem;}
+.footer-social-links a{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid var(--border-lt);color:rgba(245,237,224,.35);font-size:.82rem;transition:border-color .3s,color .3s;}
+.footer-social-links a:hover{border-color:var(--gold);color:var(--gold);}
+.footer-dev{font-size:.68rem;color:rgba(245,237,224,.18);}
+.footer-dev a{color:rgba(200,169,110,.38);transition:color .3s;}
+.footer-dev a:hover{color:var(--gold);}
+
+/* WA FLOAT */
+#wa-float{position:fixed;bottom:2rem;right:2rem;z-index:800;display:flex;flex-direction:column;align-items:flex-end;gap:.7rem;}
+.wa-btn{width:54px;height:54px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.5rem;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform .3s,opacity .3s;animation:wap 2.5s infinite;opacity:0;pointer-events:none;}
+.wa-btn.visible{opacity:1;pointer-events:all;}
+.wa-btn:hover{transform:scale(1.08);animation:none;}
+@keyframes wap{0%,100%{box-shadow:0 4px 16px rgba(37,211,102,.35);}50%{box-shadow:0 4px 28px rgba(37,211,102,.65);}}
+#back-top{width:54px;height:54px;border-radius:50%;background:var(--black-lt);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:1rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;}
+#back-top.visible{opacity:1;pointer-events:all;}
+#back-top:hover{transform:translateY(-3px);}
+
+/* ═══ RESPONSIVE ═══ */
+@media(max-width:1100px){
+  .areas-grid{grid-template-columns:repeat(2,1fr);}
+  .sobre-inner{grid-template-columns:1fr;gap:3rem;}
+  .sobre-photo{max-width:420px;margin:0 auto;}
+  .sobre-photo::before{display:none;}
+  .reels-grid{grid-template-columns:1fr;}
+  .contacto-inner{grid-template-columns:1fr;gap:3rem;}
+  .footer-inner{grid-template-columns:1fr;text-align:center;}
+  .footer-social{align-items:center;}
+}
+@media(max-width:900px){
+  .h-nav,.h-cta-btn{display:none;}
+  #menu-toggle{display:flex;}
+  #header{justify-content:space-between;}
+}
+@media(max-width:768px){
+  #header{justify-content:center;height:90px;}
+  #menu-toggle{height:90px;right:5%;}
+  #hero{min-height:100svh;}
+  .hero-photo{background-position:center center;}
+  .hero-content{grid-template-columns:1fr;padding:110px 5% 70px;gap:0;}
+  .hero-left{text-align:center;align-items:center;}
+  .hero-right{display:none;}
+  .hero-sub{margin:0 auto;}
+  .hero-btns{flex-direction:column;width:100%;}
+  .btn-gold,.btn-outline{width:100%;justify-content:center;}
+  .hero-conf{justify-content:center;}
+  .hero-mp{align-self:center;}
+  .hero-areas{justify-content:center;}
+  #areas,#sobre,#reels,#faq,#contacto{padding:70px 5%;}
+  #trustbar{padding:20px 5%;}
+  .tb-inner{grid-template-columns:1fr;background:none;gap:0;}
+  .tb-item{
+    width:100%;
+    border-bottom:1px solid rgba(200,169,110,.08);
+    padding:.9rem 0;
+    flex-direction:column;align-items:center;gap:.5rem;
+    text-align:center;
+  }
+  .tb-item:last-child{border-bottom:none;}
+  .tb-item h5{text-align:center;}
+  .tb-item p{text-align:center;}
+  .equipo-grid{grid-template-columns:1fr;}
+  #equipo{padding:70px 5%;}
+  .areas-grid{grid-template-columns:1fr;}
+  .sobre-right{align-items:center;text-align:center;}
+  .sobre-body{text-align:left;}
+  .sobre-feats{width:100%;}
+  .sobre-feat{position:relative;display:flex;justify-content:center;padding:0 1.4rem;}
+  .sobre-feat i{position:absolute;left:0;top:.15rem;}
+  .sobre-feat span{text-align:center;}
+  .reels-grid{grid-template-columns:1fr;}
+  .c-left{align-items:center;text-align:center;}
+  .c-card{flex-direction:column;align-items:center;gap:.5rem;text-align:center;}
+  .c-card h5{text-align:center;}
+  .c-card p{text-align:center;}
+  .c-form-wrap{margin-top:0;}
+  .footer-inner{grid-template-columns:1fr;text-align:center;}
+  .footer-social{align-items:center;}
+  #footer{padding:2rem 5%;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="h-gold-top"></div>
+  <div class="h-logo">
+    <div class="h-logo-name">Estudio Jurídico Valles</div>
+    <div class="h-logo-sub">Córdoba</div>
+  </div>
+  <nav class="h-nav">
+    <a href="#areas">Áreas</a>
+    <a href="#sobre">Sobre mí</a>
+    <a href="#reels">Contenido</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a href="https://wa.me/5493516018329" target="_blank" class="h-cta-btn">
+    <i class="fab fa-whatsapp"></i> Consultar
+  </a>
+</header>
+
+<button id="menu-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
+<div id="overlay"></div>
+<nav id="mobile-nav">
+  <div class="mn-logo">Estudio Jurídico Valles<span>M.P. N°1-42185 · Córdoba</span></div>
+  <a href="#areas">Áreas</a>
+  <a href="#sobre">Sobre mí</a>
+  <a href="#reels">Contenido</a>
+  <a href="#contacto">Contacto</a>
+  <a href="https://wa.me/5493516018329" target="_blank" class="mn-cta"><i class="fab fa-whatsapp"></i>&nbsp; Consultar por WhatsApp</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-gold-top"></div>
+  <div class="hero-texture"></div>
+  <div class="hero-photo"></div>
+  <div class="hero-fade"></div>
+  <div class="hero-fade-bottom"></div>
+  <div class="hero-content">
+    <div class="hero-left reveal-left">
+      <h1 class="hero-h1">
+        Tu situación merece
+        <em>una solución clara</em>
+      </h1>
+      <div class="hero-divider"></div>
+      <p class="hero-sub">Asesoramiento legal cercano, personalizado y confidencial. Estamos para acompañarte en cada etapa del proceso.</p>
+      <div class="hero-areas">
+        <span class="hero-area-pill">Derecho de Familia</span>
+        <span class="hero-area-pill">Sucesiones</span>
+        <span class="hero-area-pill">Laboral</span>
+        <span class="hero-area-pill">Jubilaciones</span>
+      </div>
+      <div class="hero-btns">
+        <a href="https://wa.me/5493516018329" target="_blank" class="btn-gold">
+          <i class="fab fa-whatsapp"></i> Consultá ahora
+        </a>
+        <a href="#sobre" class="btn-outline">
+          Conocé el estudio <i class="fas fa-arrow-down"></i>
+        </a>
+      </div>
+      <div class="hero-mp"><i class="fas fa-id-card"></i> M.P. N°1-42185 · M° Fed. T°510 F°498 · Arturo M. Bas N°373, 1° piso Of. 9°, Córdoba</div>
+      <div class="hero-conf"><i class="fas fa-lock"></i> Consultas tratadas con absoluta confidencialidad</div>
+    </div>
+    <div class="hero-right reveal-right">
+      <div class="hero-stat">
+        <div class="hero-stat-num"><span class="hero-counter" data-target="10" data-prefix="" data-suffix="+">0</span></div>
+        <div class="hero-stat-label">Años de trayectoria en Córdoba</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num"><span class="hero-counter" data-target="4" data-prefix="" data-suffix="">0</span></div>
+        <div class="hero-stat-label">Áreas de especialización</div>
+      </div>
+      <div class="hero-areas-vert">
+        <div class="hero-area-row"><i class="fas fa-chevron-right"></i> Divorcios, alimentos y régimen de comunicación</div>
+        <div class="hero-area-row"><i class="fas fa-chevron-right"></i> Sucesiones y herencias</div>
+        <div class="hero-area-row"><i class="fas fa-chevron-right"></i> Despidos y reclamos laborales</div>
+        <div class="hero-area-row"><i class="fas fa-chevron-right"></i> Jubilaciones y pensiones</div>
+        <div class="hero-area-row"><i class="fas fa-chevron-right"></i> Atención presencial y online · Córdoba Capital</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div id="trustbar">
+  <div class="tb-inner">
+    <div class="tb-item reveal">
+      <div class="tb-icon"><i class="fas fa-shield-alt"></i></div>
+      <div><h5>Confidencialidad total</h5><p>Tu caso es tratado con reserva absoluta.</p></div>
+    </div>
+    <div class="tb-item reveal">
+      <div class="tb-icon"><i class="fas fa-comments"></i></div>
+      <div><h5>Atención personalizada</h5><p>Te acompañamos en cada etapa del proceso.</p></div>
+    </div>
+    <div class="tb-item reveal">
+      <div class="tb-icon"><i class="fas fa-bolt"></i></div>
+      <div><h5>Respuesta rápida</h5><p>Te contactamos a la brevedad por WhatsApp.</p></div>
+    </div>
+    <div class="tb-item reveal">
+      <div class="tb-icon"><i class="fas fa-map-marker-alt"></i></div>
+      <div><h5>Córdoba Capital</h5><p>Arturo M. Bas N°373, 1° piso, Of. 9°</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ÁREAS -->
+<section id="areas">
+  <div class="areas-inner">
+    <div class="areas-head reveal">
+      <span class="sec-tag">Áreas de práctica</span>
+      <h2 class="sec-title">¿En qué podemos <em>ayudarte?</em></h2>
+    </div>
+    <div class="areas-grid">
+      <div class="area-card reveal">
+        <div class="area-num">01</div>
+        <div class="area-icon"><i class="fas fa-heart"></i></div>
+        <h3>Derecho de Familia</h3>
+        <p>Divorcios, alimentos, cuota alimentaria, régimen de comunicación, tenencia y conflictos familiares complejos.</p>
+      </div>
+      <div class="area-card reveal">
+        <div class="area-num">02</div>
+        <div class="area-icon"><i class="fas fa-scroll"></i></div>
+        <h3>Sucesiones</h3>
+        <p>Declaratoria de herederos, partición de herencia, acuerdos sucesorios y resolución de conflictos entre herederos.</p>
+      </div>
+      <div class="area-card reveal">
+        <div class="area-num">03</div>
+        <div class="area-icon"><i class="fas fa-briefcase"></i></div>
+        <h3>Derecho Laboral</h3>
+        <p>Despidos injustificados, diferencias salariales, liquidaciones, reclamos laborales y representación ante organismos.</p>
+      </div>
+      <div class="area-card reveal">
+        <div class="area-num">04</div>
+        <div class="area-icon"><i class="fas fa-user-clock"></i></div>
+        <h3>Jubilaciones y Pensiones</h3>
+        <p>Trámites previsionales, jubilación anticipada, pensiones y actualización de haberes ante ANSES y organismos provinciales.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE MÍ -->
+<section id="sobre">
+  <div class="sobre-pat"></div>
+  <div class="sobre-inner">
+    <div class="sobre-photo reveal-left">
+      <img src="./abogada.png" alt="Dra. Agustina Valles" class="sobre-photo-img">
+      <div class="sobre-photo-badge">
+        <div class="badge-num">M.P.</div>
+        <div class="badge-label">N° 1-42185</div>
+      </div>
+    </div>
+    <div class="sobre-right reveal-right">
+      <span class="sec-tag">El estudio</span>
+      <h2 class="sec-title" style="color:var(--cream);">Estudio Jurídico <em>Valles</em></h2>
+      <p class="sobre-body">Somos un equipo de abogados especializados en Derecho de Familia, Sucesiones, Laboral y Jubilaciones. Nos distingue el trato cercano, la escucha genuina y la capacidad de ordenar situaciones complejas con claridad y estrategia — porque detrás de cada caso hay una persona real que merece ser acompañada con dedicación.</p>
+      <div class="sobre-quote">
+        <p>"Cada consulta es el inicio de una solución. Nuestro compromiso es que entiendas cada paso del camino."</p>
+      </div>
+      <div class="sobre-feats">
+        <div class="sobre-feat"><i class="fas fa-check-circle"></i><span><strong>Equipo matriculado</strong> — M.P. N°1-42185 · M° Fed. T°510 F°498 · Córdoba</span></div>
+        <div class="sobre-feat"><i class="fas fa-check-circle"></i><span>Especialización en Derecho de Familia y Sucesiones</span></div>
+        <div class="sobre-feat"><i class="fas fa-check-circle"></i><span>Atención directa y personalizada en cada caso</span></div>
+        <div class="sobre-feat"><i class="fas fa-check-circle"></i><span>Honorarios claros desde el primer contacto</span></div>
+      </div>
+      <a href="https://wa.me/5493516018329" target="_blank" class="btn-gold" style="width:fit-content;">
+        <i class="fab fa-whatsapp"></i> Consultá por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- REELS -->
+<section id="reels">
+  <div class="reels-pat"></div>
+  <div class="reels-inner">
+    <div class="reels-head reveal">
+      <span class="sec-tag">Contenido en Instagram</span>
+      <h2 class="sec-title" style="color:var(--cream);">Información legal que <em>te sirve</em></h2>
+      <p>Seguinos en Instagram para recibir contenido sobre tus derechos, consultas frecuentes y novedades legales.</p>
+    </div>
+    <div class="reels-grid">
+      <div class="reel-wrap reveal">
+        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYzi2srRN-D/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;box-shadow:none;margin:0;max-width:100%;min-width:100%;padding:0;width:100%;"><div style="padding:16px;"><a href="https://www.instagram.com/reel/DYzi2srRN-D/?utm_source=ig_embed&amp;utm_campaign=loading" style="background:#FFFFFF;line-height:0;padding:0;text-align:center;text-decoration:none;width:100%;" target="_blank"><div style="display:flex;flex-direction:row;align-items:center;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:40px;margin-right:14px;width:40px;"></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:100px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:60px;"></div></div></div><div style="padding:19% 0;"></div><div style="display:block;height:50px;margin:0 auto 12px;width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top:8px;"><div style="color:#3897f0;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:550;line-height:18px;">Ver esta publicación en Instagram</div></div><div style="padding:12.5% 0;"></div><div style="display:flex;flex-direction:row;margin-bottom:14px;align-items:center;"><div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(0px) translateY(7px);"></div><div style="background-color:#F4F4F4;height:12.5px;transform:rotate(-45deg) translateX(3px) translateY(1px);width:12.5px;flex-grow:0;margin-right:14px;margin-left:2px;"></div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(9px) translateY(-18px);"></div></div><div style="margin-left:8px;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:20px;width:20px;"></div><div style="width:0;height:0;border-top:2px solid transparent;border-left:6px solid #f4f4f4;border-bottom:2px solid transparent;transform:translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left:auto;"><div style="width:0px;border-top:8px solid #F4F4F4;border-right:8px solid transparent;transform:translateY(16px);"></div><div style="background-color:#F4F4F4;flex-grow:0;height:12px;width:16px;transform:translateY(-4px);"></div><div style="width:0;height:0;border-top:8px solid #F4F4F4;border-left:8px solid transparent;transform:translateY(-4px) translateX(8px);"></div></div></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;margin-bottom:24px;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:224px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:144px;"></div></div></a><p style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;line-height:17px;margin-bottom:0;margin-top:8px;overflow:hidden;padding:8px 0 7px;text-align:center;text-overflow:ellipsis;white-space:nowrap;"><a href="https://www.instagram.com/reel/DYzi2srRN-D/?utm_source=ig_embed&amp;utm_campaign=loading" style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:normal;line-height:17px;text-decoration:none;" target="_blank">Una publicación compartida por Estudio Jurídico Valles- Abogados (@estudiojuridicovalles.abogados)</a></p></div></blockquote>
+      </div>
+      <div class="reel-wrap reveal">
+        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DW9dHuCETMm/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;box-shadow:none;margin:0;max-width:100%;min-width:100%;padding:0;width:100%;"><div style="padding:16px;"><a href="https://www.instagram.com/reel/DW9dHuCETMm/?utm_source=ig_embed&amp;utm_campaign=loading" style="background:#FFFFFF;line-height:0;padding:0;text-align:center;text-decoration:none;width:100%;" target="_blank"><div style="display:flex;flex-direction:row;align-items:center;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:40px;margin-right:14px;width:40px;"></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:100px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:60px;"></div></div></div><div style="padding:19% 0;"></div><div style="display:block;height:50px;margin:0 auto 12px;width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top:8px;"><div style="color:#3897f0;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:550;line-height:18px;">Ver esta publicación en Instagram</div></div><div style="padding:12.5% 0;"></div><div style="display:flex;flex-direction:row;margin-bottom:14px;align-items:center;"><div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(0px) translateY(7px);"></div><div style="background-color:#F4F4F4;height:12.5px;transform:rotate(-45deg) translateX(3px) translateY(1px);width:12.5px;flex-grow:0;margin-right:14px;margin-left:2px;"></div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(9px) translateY(-18px);"></div></div><div style="margin-left:8px;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:20px;width:20px;"></div><div style="width:0;height:0;border-top:2px solid transparent;border-left:6px solid #f4f4f4;border-bottom:2px solid transparent;transform:translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left:auto;"><div style="width:0px;border-top:8px solid #F4F4F4;border-right:8px solid transparent;transform:translateY(16px);"></div><div style="background-color:#F4F4F4;flex-grow:0;height:12px;width:16px;transform:translateY(-4px);"></div><div style="width:0;height:0;border-top:8px solid #F4F4F4;border-left:8px solid transparent;transform:translateY(-4px) translateX(8px);"></div></div></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;margin-bottom:24px;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:224px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:144px;"></div></div></a><p style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;line-height:17px;margin-bottom:0;margin-top:8px;overflow:hidden;padding:8px 0 7px;text-align:center;text-overflow:ellipsis;white-space:nowrap;"><a href="https://www.instagram.com/reel/DW9dHuCETMm/?utm_source=ig_embed&amp;utm_campaign=loading" style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:normal;line-height:17px;text-decoration:none;" target="_blank">Una publicación compartida por Estudio Jurídico Valles- Abogados (@estudiojuridicovalles.abogados)</a></p></div></blockquote>
+      </div>
+      <div class="reel-wrap reveal">
+        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/CuiCjJhgvbU/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:0;box-shadow:none;margin:0;max-width:100%;min-width:100%;padding:0;width:100%;"><div style="padding:16px;"><a href="https://www.instagram.com/reel/CuiCjJhgvbU/?utm_source=ig_embed&amp;utm_campaign=loading" style="background:#FFFFFF;line-height:0;padding:0;text-align:center;text-decoration:none;width:100%;" target="_blank"><div style="display:flex;flex-direction:row;align-items:center;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:40px;margin-right:14px;width:40px;"></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:100px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:60px;"></div></div></div><div style="padding:19% 0;"></div><div style="display:block;height:50px;margin:0 auto 12px;width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top:8px;"><div style="color:#3897f0;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:550;line-height:18px;">Ver esta publicación en Instagram</div></div><div style="padding:12.5% 0;"></div><div style="display:flex;flex-direction:row;margin-bottom:14px;align-items:center;"><div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(0px) translateY(7px);"></div><div style="background-color:#F4F4F4;height:12.5px;transform:rotate(-45deg) translateX(3px) translateY(1px);width:12.5px;flex-grow:0;margin-right:14px;margin-left:2px;"></div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(9px) translateY(-18px);"></div></div><div style="margin-left:8px;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:20px;width:20px;"></div><div style="width:0;height:0;border-top:2px solid transparent;border-left:6px solid #f4f4f4;border-bottom:2px solid transparent;transform:translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left:auto;"><div style="width:0px;border-top:8px solid #F4F4F4;border-right:8px solid transparent;transform:translateY(16px);"></div><div style="background-color:#F4F4F4;flex-grow:0;height:12px;width:16px;transform:translateY(-4px);"></div><div style="width:0;height:0;border-top:8px solid #F4F4F4;border-left:8px solid transparent;transform:translateY(-4px) translateX(8px);"></div></div></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;margin-bottom:24px;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:224px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:144px;"></div></div></a><p style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;line-height:17px;margin-bottom:0;margin-top:8px;overflow:hidden;padding:8px 0 7px;text-align:center;text-overflow:ellipsis;white-space:nowrap;"><a href="https://www.instagram.com/reel/CuiCjJhgvbU/?utm_source=ig_embed&amp;utm_campaign=loading" style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:normal;line-height:17px;text-decoration:none;" target="_blank">Una publicación compartida por Estudio Jurídico Valles- Abogados (@estudiojuridicovalles.abogados)</a></p></div></blockquote>
+      </div>
+    </div>
+    <div class="reels-cta reveal">
+      <a href="https://www.instagram.com/estudiojuridicovalles.abogados/" target="_blank" class="reels-ig-link">
+        <i class="fab fa-instagram"></i> Ver más en @estudiojuridicovalles.abogados
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPO -->
+<section id="equipo">
+  <div class="equipo-pat"></div>
+  <div class="equipo-inner">
+    <div class="equipo-head reveal">
+      <span class="sec-tag">El equipo</span>
+      <h2 class="sec-title" style="color:var(--cream);">Profesionales a tu <em>servicio</em></h2>
+    </div>
+    <div class="equipo-grid">
+      <div class="miembro reveal">
+        <div class="miembro-avatar">
+          <img src="./abogada.png" alt="Dra. Agustina Valles">
+        </div>
+        <h4>Dra. Agustina Valles</h4>
+        <div class="miembro-role">Abogada · Directora</div>
+        <a href="https://wa.me/5493516018329" target="_blank" class="miembro-wa">
+          <i class="fab fa-whatsapp"></i> 3516 018329
+        </a>
+      </div>
+      <div class="miembro reveal">
+        <div class="miembro-avatar">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face" alt="Dr. Marcelo Valles">
+        </div>
+        <h4>Dr. Marcelo Valles</h4>
+        <div class="miembro-role">Abogado</div>
+        <a href="https://wa.me/5493516070909" target="_blank" class="miembro-wa">
+          <i class="fab fa-whatsapp"></i> 3516 070909
+        </a>
+      </div>
+      <div class="miembro reveal">
+        <div class="miembro-avatar">
+          <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=200&h=200&fit=crop&crop=face" alt="Dra. Victoria Becerra">
+        </div>
+        <h4>Dra. Victoria Becerra</h4>
+        <div class="miembro-role">Abogada</div>
+        <a href="https://wa.me/5493571620401" target="_blank" class="miembro-wa">
+          <i class="fab fa-whatsapp"></i> 3571 620401
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="faq-inner">
+    <div class="faq-head reveal">
+      <span class="sec-tag">Preguntas frecuentes</span>
+      <h2 class="sec-title">Lo que más <em>nos preguntan</em></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">¿Cómo inicio una consulta?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Podés contactarnos directamente por WhatsApp o completar el formulario de contacto. Te respondemos a la brevedad para coordinar una primera consulta.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">¿Qué necesito para el trámite de sucesión?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Para iniciar una sucesión necesitás el acta de defunción del causante, documentación que acredite el vínculo con los herederos y, de ser posible, información sobre los bienes. En la consulta inicial te asesoramos sobre cada caso en particular.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">¿Qué ocurre si no pagaron la cuota alimentaria?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>El incumplimiento de la cuota alimentaria tiene consecuencias legales concretas: se puede iniciar ejecución judicial, solicitar embargo de cuentas y sueldos, y en casos graves puede configurar el delito de incumplimiento de los deberes de asistencia familiar.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">¿Puedo iniciar el trámite jubilatorio antes de cumplir la edad?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>En determinadas situaciones sí. Existen regímenes de retiro anticipado, pensiones por invalidez y modalidades especiales según la actividad. Te asesoramos sobre las opciones disponibles según tu situación particular.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">¿Atienden de forma online?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Sí. Realizamos consultas por videollamada según la disponibilidad de cada caso. El estudio está ubicado en Arturo M. Bas N°373, 1° piso, Of. 9°, Córdoba Capital.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="contacto-pat"></div>
+  <div class="contacto-vig"></div>
+  <div class="contacto-inner">
+    <div class="c-left reveal-left">
+      <span class="sec-tag">Contacto</span>
+      <h2 class="sec-title" style="color:var(--cream);">Consultá de forma <em>confidencial</em></h2>
+      <p class="c-desc">Atendemos de manera personalizada cada consulta. Podés comunicarte por WhatsApp o completar el formulario y te contactamos a la brevedad.</p>
+      <div class="c-cards">
+        <div class="c-card">
+          <div class="c-card-icon"><i class="fab fa-whatsapp"></i></div>
+          <div><h5>WhatsApp</h5><p><a href="https://wa.me/5493516018329">3516 018329</a></p></div>
+        </div>
+        <div class="c-card">
+          <div class="c-card-icon"><i class="fas fa-envelope"></i></div>
+          <div><h5>Email</h5><p><a href="mailto:estudiojuridicovallesyasoc@gmail.com">estudiojuridicovallesyasoc@gmail.com</a></p></div>
+        </div>
+        <div class="c-card">
+          <div class="c-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div><h5>Dirección</h5><p>Arturo M. Bas N°373, 1° piso, Of. 9°, Córdoba</p></div>
+        </div>
+        <div class="c-card">
+          <div class="c-card-icon"><i class="fab fa-instagram"></i></div>
+          <div><h5>Instagram</h5><p><a href="https://www.instagram.com/estudiojuridicovalles.abogados/" target="_blank">@estudiojuridicovalles.abogados</a></p></div>
+        </div>
+        <div class="c-card">
+          <div class="c-card-icon"><i class="fas fa-id-badge"></i></div>
+          <div><h5>Matrícula</h5><p>M.P. N°1-42185 · M° Fed. T°510 F°498</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="c-form-wrap reveal-right">
+      <div class="c-form-head">
+        <h3>Envianos tu consulta</h3>
+        <p>Completá el formulario y te respondemos por WhatsApp.</p>
+      </div>
+      <div class="c-form-body">
+        <form class="c-form" onsubmit="sendWA(event)">
+          <input type="text" id="cf-nombre" placeholder="Tu nombre" required>
+          <input type="tel" id="cf-tel" placeholder="Tu WhatsApp o teléfono" required>
+          <div class="c-sel-wrap">
+            <select id="cf-area">
+              <option value="" disabled selected>¿Sobre qué necesitás asesorarte?</option>
+              <option>Derecho de Familia</option>
+              <option>Sucesiones</option>
+              <option>Derecho Laboral</option>
+              <option>Jubilaciones y Pensiones</option>
+              <option>Otra consulta</option>
+            </select>
+            <svg class="c-sel-arr" width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <path d="M2 4.5L7 9.5L12 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+            </svg>
+          </div>
+          <textarea id="cf-msg" placeholder="Contanos brevemente tu situación..."></textarea>
+          <button type="submit" class="c-submit">
+            <i class="fab fa-whatsapp"></i> Enviar por WhatsApp
+          </button>
+          <div class="c-priv"><i class="fas fa-lock"></i> Tu consulta es tratada con absoluta confidencialidad</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="fb-name">Estudio Jurídico Valles</div>
+      <div class="fb-mp">M.P. N°1-42185 · M° Fed. T°510 F°498 · Córdoba</div>
+    </div>
+    <div class="footer-info">
+      <p>Arturo M. Bas N°373, 1° piso, Of. 9° — Córdoba Capital</p>
+      <p><a href="https://wa.me/5493516018329">WhatsApp 3516 018329</a></p>
+      <p><a href="mailto:estudiojuridicovallesyasoc@gmail.com">estudiojuridicovallesyasoc@gmail.com</a></p>
+      <p style="margin-top:.3rem;">© 2026 Estudio Jurídico Valles · Todos los derechos reservados</p>
+      <p>Desarrollado por <a href="https://instagram.com/sageedev/" target="_blank">@sageeDev</a></p>
+    </div>
+    <div class="footer-social">
+      <div class="footer-social-links">
+        <a href="https://www.instagram.com/estudiojuridicovalles.abogados/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.instagram.com/estudiojuridicovalles.abogados/" target="_blank" title="Estudio"><i class="fab fa-instagram" style="font-size:.7rem;"></i></a>
+        <a href="https://wa.me/5493516018329" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+      <div class="footer-dev">Desarrollado por <a href="https://instagram.com/sageedev/" target="_blank">@sageeDev</a></div>
+    </div>
+  </div>
+</footer>
+
+<div id="wa-float">
+  <div id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-chevron-up"></i></div>
+  <a href="https://wa.me/5493516018329" target="_blank" class="wa-btn"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+<script async src="//www.instagram.com/embed.js"></script>
+<script>
+// Header scroll
+window.addEventListener('scroll',()=>{
+  document.getElementById('header').classList.toggle('scrolled',window.scrollY>60);
+  const s=window.scrollY>400;
+  document.getElementById('back-top').classList.toggle('visible',s);
+  document.querySelector('.wa-btn').classList.toggle('visible',s);
+});
+
+// Hamburger
+const toggle=document.getElementById('menu-toggle'),mn=document.getElementById('mobile-nav'),ov=document.getElementById('overlay');
+function closeMenu(){toggle.classList.remove('open');mn.classList.remove('open');ov.classList.remove('open');}
+toggle.addEventListener('click',()=>{const o=toggle.classList.toggle('open');mn.classList.toggle('open',o);ov.classList.toggle('open',o);});
+ov.addEventListener('click',closeMenu);
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+
+// Reveal
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');obs.unobserve(x.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>obs.observe(el));
+
+// FAQ
+document.querySelectorAll('.faq-item').forEach(item=>{
+  item.querySelector('.faq-q').addEventListener('click',()=>{
+    const isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!isOpen)item.classList.add('open');
+  });
+});
+
+// Contador animado hero stats
+const heroObs = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.querySelectorAll('.hero-counter').forEach(el => {
+        const target = +el.dataset.target;
+        const prefix = el.dataset.prefix || '';
+        const suffix = el.dataset.suffix || '';
+        const duration = 1400;
+        const step = target / (duration / 16);
+        let current = 0;
+        const timer = setInterval(() => {
+          current += step;
+          if(current >= target){
+            current = target;
+            clearInterval(timer);
+          }
+          el.textContent = prefix + Math.floor(current) + suffix;
+        }, 16);
+      });
+      heroObs.unobserve(entry.target);
+    }
+  });
+}, {threshold: .3});
+const heroRight = document.querySelector('.hero-right');
+if(heroRight) heroObs.observe(heroRight);
+function sendWA(e){
+  e.preventDefault();
+  const n=document.getElementById('cf-nombre').value;
+  const t=document.getElementById('cf-tel').value;
+  const a=document.getElementById('cf-area').value||'No especificada';
+  const m=document.getElementById('cf-msg').value||'Sin detalle';
+  const txt=`Hola Dra. Valles, me contacto desde su sitio web.\n\n*Nombre:* ${n}\n*Teléfono:* ${t}\n*Consulta:* ${a}\n*Detalle:* ${m}`;
+  window.open(`https://wa.me/5493516018329?text=${encodeURIComponent(txt)}`,'_blank');
+}
+</script>
+</body>
+</html>
